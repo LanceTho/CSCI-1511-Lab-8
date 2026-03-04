@@ -2,7 +2,7 @@
 rectangle.py
 Lance Thongsavanh
 Create 2 functions that calculate area and perimeter
-3/2/2026
+3/4/2026
 """
 
 #calculates the area based on the width and height

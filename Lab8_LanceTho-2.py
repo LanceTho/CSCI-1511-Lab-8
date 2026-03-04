@@ -2,7 +2,7 @@
 Lab8_LanceTho-2.py
 Lance Thongsavanh
 Create a menu-driven program that calculates the area and perimeter/circumference of circles and rectangles by importing functions from separate modules.
-3/2/2026
+3/4/2026
 """
 #import circle.py and rectangle.py
 from circle import area as circle_area
