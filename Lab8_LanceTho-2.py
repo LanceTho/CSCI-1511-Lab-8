@@ -22,6 +22,14 @@ def display_menu() -> None:
     print(f"5. Exit")
     
 def validate_input(prompt: str) -> float:
+    """Keeps prompting the user to enter a positive number
+
+    Args:
+        prompt (str): The message asking the user to enter a number
+
+    Returns:
+        float: The positive number that the user input
+    """
     is_positive: bool = False
     while not is_positive:
         user_input: float = float(input(prompt))
