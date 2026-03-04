@@ -11,8 +11,15 @@ from rectangle import area as rectangle_area
 from rectangle import perimeter
 
 #aliases are necessary when importing circle and rectangle because they share a function name that are different from each other
+
+def display_menu() -> None:
+    print(f"Geometry Calculator")
+    print(f"-------------------")
+    print(f"1. Calculate Circle Area")
+    print(f"2. Calculate Circle Circumference")
+    print(f"3. Calculate Rectangle Area")
+    print(f"4. Calculate Rectangle Perimeter")
+    print(f"5. Exit")
+    
 if __name__ == "__main__":
-    print(f"The area of a circle with a radius of 5 is: {circle_area(5):.3f}")
-    print(f"The circumference of a circle with a radius of 5 is: {circumference(5):.3f}")
-    print(f"The area of a rectangle with a width of 5 and a height of 3 is: {rectangle_area(5,3):.2f}")
-    print(f"The perimeter of a rectangle with a width of 5 and a height of 3 is: {perimeter(5,3):.2f}")
+    display_menu()
