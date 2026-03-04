@@ -43,3 +43,5 @@ if __name__ == "__main__":
             case 5:
                 print(f"Goodbye!")
                 break
+            case _:
+                print(f"Error: Invalid option")
