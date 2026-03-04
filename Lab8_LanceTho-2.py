@@ -22,22 +22,24 @@ def display_menu() -> None:
     print(f"5. Exit")
     
 if __name__ == "__main__":
-    display_menu()
-    user_input: int = int(input("Enter your choice (1-5): "))
-    match user_input:
-        case 1:
-            radius: float = float(input("Enter the radius of the circle: "))
-            print(f"The area of the cirlce is: {circle_area(radius):.3f}")
-        case 2:
-            radius: float = float(input("Enter the radius of the circle: "))
-            print(f"The circumference of the cirlce is: {circumference(radius):.3f}")
-        case 3:
-            width: float = float(input("Enter the width of the rectangle: "))
-            height: float = float(input("Enter the height of the rectangle: "))
-            print(f"The area of the rectangle is {rectangle_area(width,height):.2f}")
-        case 4:
-            width: float = float(input("Enter the width of the rectangle: "))
-            height: float = float(input("Enter the height of the rectangle: "))
-            print(f"The perimeter of the rectangle is {perimeter(width,height):.2f}")
-        case 5:
-            print(f"Goodbye!")
+    while True:
+        display_menu()
+        user_input: int = int(input("Enter your choice (1-5): "))
+        match user_input:
+            case 1:
+                radius: float = float(input("Enter the radius of the circle: "))
+                print(f"The area of the cirlce is: {circle_area(radius):.3f}")
+            case 2:
+                radius: float = float(input("Enter the radius of the circle: "))
+                print(f"The circumference of the cirlce is: {circumference(radius):.3f}")
+            case 3:
+                width: float = float(input("Enter the width of the rectangle: "))
+                height: float = float(input("Enter the height of the rectangle: "))
+                print(f"The area of the rectangle is {rectangle_area(width,height):.2f}")
+            case 4:
+                width: float = float(input("Enter the width of the rectangle: "))
+                height: float = float(input("Enter the height of the rectangle: "))
+                print(f"The perimeter of the rectangle is {perimeter(width,height):.2f}")
+            case 5:
+                print(f"Goodbye!")
+                break
