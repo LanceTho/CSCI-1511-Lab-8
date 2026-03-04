@@ -21,27 +21,44 @@ def display_menu() -> None:
     print(f"4. Calculate Rectangle Perimeter")
     print(f"5. Exit")
     
+def validate_input(prompt: str) -> float:
+    is_positive: bool = False
+    while not is_positive:
+        user_input: float = float(input(prompt))
+        if user_input <= 0:
+            print(f"Invalid number. Please enter a positive number")
+            continue
+        is_positive = True
+    return user_input
+
 if __name__ == "__main__":
     while True:
+        is_valid_input: bool = False
         display_menu()
         user_input: int = int(input("Enter your choice (1-5): "))
         match user_input:
             case 1:
-                radius: float = float(input("Enter the radius of the circle: "))
-                print(f"The area of the cirlce is: {circle_area(radius):.3f}")
+                radius: float = validate_input("Enter the radius of the circle: ")
+                print(f"The area of the cirlce is: {circle_area(radius):.3f}") 
             case 2:
-                radius: float = float(input("Enter the radius of the circle: "))
+                radius: float = validate_input("Enter the radius of the circle: ")
                 print(f"The circumference of the cirlce is: {circumference(radius):.3f}")
+            
             case 3:
-                width: float = float(input("Enter the width of the rectangle: "))
-                height: float = float(input("Enter the height of the rectangle: "))
+                width: float = validate_input("Enter the width of the rectangle: ")
+                is_valid_input = False
+                height: float = validate_input("Enter the height of the rectangle: ")
                 print(f"The area of the rectangle is {rectangle_area(width,height):.2f}")
+            
             case 4:
-                width: float = float(input("Enter the width of the rectangle: "))
-                height: float = float(input("Enter the height of the rectangle: "))
+                width: float = validate_input("Enter the width of the rectangle: ")
+                is_valid_input = False
+                height: float = validate_input("Enter the height of the rectangle: ")
                 print(f"The perimeter of the rectangle is {perimeter(width,height):.2f}")
+            
             case 5:
                 print(f"Goodbye!")
                 break
+            
             case _:
                 print(f"Error: Invalid option")
